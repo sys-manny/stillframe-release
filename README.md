@@ -1,9 +1,9 @@
 <p align="center"><img src="assets/stillframe-hidden-s.svg" width="88" alt="Stillframe Hidden S logo"></p>
-<h1 align="center">Stillframe 0.8.1</h1>
+<h1 align="center">Stillframe 0.8.2</h1>
 <p align="center">Browse, organize, and review photos and videos in their existing folders.</p>
 <p align="center">
-  <a href="https://github.com/sys-manny/stillframe-release/releases/download/v0.8.1/Stillframe-0.8.1-win-x64.zip"><strong>Download for Windows x64</strong></a>
-  &nbsp; · &nbsp; <a href="INSTALL-0.8.1.md">Getting started</a>
+  <a href="https://github.com/sys-manny/stillframe-release/releases/download/v0.8.2/Stillframe-0.8.2-win-x64.zip"><strong>Download for Windows x64</strong></a>
+  &nbsp; · &nbsp; <a href="INSTALL-0.8.2.md">Getting started</a>
   &nbsp; · &nbsp; <a href="https://github.com/sys-manny/stillframe-release/issues">Report a problem</a>
 </p>
 <p align="center"><a href="https://slint.dev/"><img src="assets/made-with-slint.png" width="118" alt="Made with Slint"></a></p>
@@ -22,7 +22,12 @@ Under **Preferences → Accent**, choose **Sage**, **Arctic**, **Rose**, or **Or
 
 <img src="assets/stillframe-076-accents.png" width="392" alt="Stillframe Accent menu showing Sage green, Arctic blue, Rose pink, and Orchid purple">
 
-## Latest 0.8.1 update
+## Latest 0.8.2 update
+
+- **Keep browsing during profile import.** Review a `.library` backup, select the categories, and choose **Prepare import**. Stillframe verifies and prepares the import in the background. Choose **Import and restart** when it is ready. Your current profile stays in use until restart.
+- **Find Exit fullscreen next to Pop out.** Both controls are in the top-right of the fullscreen player.
+
+## Media browsing and playback
 
 - **Keep browsing while media is open.** Photos open in the resizable Details dock on selection. Videos show a saved poster or placeholder until you press Play. Fullscreen and the borderless pop-out are available from the dock.
 - **Use the wider seek bar.** The dock, fullscreen, and pop-out use the available width with a small gap before the timestamp. The bar stays in place as the timestamp grows.
@@ -47,22 +52,24 @@ Use the browser to select a photo while the dock is open. Previous and Next move
 
 ## Run the portable app
 
-1. [Download the ZIP](https://github.com/sys-manny/stillframe-release/releases/download/v0.8.1/Stillframe-0.8.1-win-x64.zip) and extract the entire archive to a writable folder.
+1. [Download the ZIP](https://github.com/sys-manny/stillframe-release/releases/download/v0.8.2/Stillframe-0.8.2-win-x64.zip) and extract the entire archive to a writable folder.
 2. Open `Stillframe.exe`.
 3. Choose **Add library** to register a media folder.
 
-To upgrade, use **Preferences → Backup & import** in your existing copy. Select **Settings**, **Thumbnails**, **Tags** and **People data** for a complete profile, save a `.library` archive, then import it in the new copy and restart. Original media stays in its folders. Closed-profile copying is also supported: preserve the complete `app/Stillframe` folder with all files/subfolders together.
+To upgrade, use **Preferences → Backup & import** in your existing copy. Select **Settings**, **Thumbnails**, **Tags** and **People data** for a complete profile, save a `.library` archive, then select it in the new copy, review the categories, and choose **Prepare import**. Keep browsing while Stillframe prepares the import. When it is ready, choose **Import and restart**. Original media stays in its folders. Closed-profile copying is also supported: preserve the complete `app/Stillframe` folder with all files/subfolders together.
 
-[Getting started](INSTALL-0.8.1.md) · [Release notes and known limits](RELEASE-0.8.1.md) · [SHA-256 checksums](https://github.com/sys-manny/stillframe-release/releases/download/v0.8.1/SHA256SUMS.txt)
+[Getting started](INSTALL-0.8.2.md) · [Release notes and known limits](RELEASE-0.8.2.md) · [SHA-256 checksums](https://github.com/sys-manny/stillframe-release/releases/download/v0.8.2/SHA256SUMS.txt)
 
 The portable app supports writable local NTFS and exFAT drives that Windows reports as fixed.
 
+Already running a complete Stillframe 0.8.1 copy? You can use the [replacement executable](https://github.com/sys-manny/stillframe-release/releases/download/v0.8.2/Stillframe-0.8.2.exe) and keep your current profile in place. Follow the [executable-only upgrade instructions](INSTALL-0.8.2.md#update-an-existing-081-copy).
+
 ## Previous releases
 
-Earlier downloads are available on the [Releases page](https://github.com/sys-manny/stillframe-release/releases). The 0.8.0 [installation guide](https://github.com/sys-manny/stillframe-release/blob/v0.8.0/INSTALL-0.8.0.md) and [release notes](https://github.com/sys-manny/stillframe-release/blob/v0.8.0/RELEASE-0.8.0.md) are archived at that tag.
+Earlier downloads are available on the [Releases page](https://github.com/sys-manny/stillframe-release/releases). See the 0.8.1 [installation guide](https://github.com/sys-manny/stillframe-release/blob/v0.8.1/INSTALL-0.8.1.md) and [release notes](https://github.com/sys-manny/stillframe-release/blob/v0.8.1/RELEASE-0.8.1.md). The 0.8.0 [installation guide](https://github.com/sys-manny/stillframe-release/blob/v0.8.0/INSTALL-0.8.0.md) and [release notes](https://github.com/sys-manny/stillframe-release/blob/v0.8.0/RELEASE-0.8.0.md) are archived at that tag.
 
 ## License and runtime source
 
 Stillframe is free for personal, noncommercial use under the [Stillframe Personal Use License](LICENSE). Media and face processing run locally.
 
-0.8.1 ships with the same playback DLLs as the 0.7.2 public release. [Corresponding playback runtime source](https://github.com/sys-manny/stillframe-release/releases/download/v0.7.2/Stillframe-0.7.2-playback-runtime-source.zip)
+0.8.2 ships with the same playback DLLs as the 0.7.2 public release. [Corresponding playback runtime source](https://github.com/sys-manny/stillframe-release/releases/download/v0.7.2/Stillframe-0.7.2-playback-runtime-source.zip)

@@ -8,6 +8,12 @@
 </p>
 <p align="center"><a href="https://slint.dev/"><img src="assets/made-with-slint.png" width="118" alt="Made with Slint"></a></p>
 
+## Windows testing build
+
+[Try Stillframe 0.8.3-r6](https://github.com/sys-manny/stillframe-release/releases/tag/v0.8.3-r6) for automatic thumbnails while browsing, startup progress in the footer, and portable JSON backups. Use a separate test folder. **0.8.2 remains the stable download.**
+
+[Installation](INSTALL-0.8.3-r6.md) · [Prerelease notes](RELEASE-0.8.3-r6.md) · [Testing checksums](SHA256SUMS-0.8.3-r6.txt)
+
 ## Light and dark modes
 
 | Light | Dark |
